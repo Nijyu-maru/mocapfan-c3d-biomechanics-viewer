@@ -15,8 +15,8 @@ This add-on is intended for visualization, not quantitative biomechanical analys
 
 ## Download and Documentation
 
-- [English](https://mocapfan.jp/c3d-biomechanics-viewer-en/)
-- [Japanese](https://mocapfan.jp/c3d-biomechanics-viewer/)
+- [English](https://mocapfan.jp/mocapfan-c3d-biomechanics-viewer-en/)
+- [Japanese](https://mocapfan.jp/mocapfan-c3d-biomechanics-viewer/)
 
 ## Bug Reports
 
